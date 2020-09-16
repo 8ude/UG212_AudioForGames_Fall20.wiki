@@ -9,3 +9,7 @@
 ### Week 3:
 
 **[Lecture Slides, Part 1 - Psychoacoustics](https://docs.google.com/presentation/d/1HNFKP1vl2qivlr1Vxp_usnL1NRWMD8ieV3zhEsQMc98/edit?usp=sharing)**
+
+**[Zoom Recordings From Lecture](https://nyu.zoom.us/rec/share/VyV8W3vCJ567Nc6r-wUjh2M1-dnfS21fip_E_bntV2S72QdFwZtoyMPYGVLeoUrg.ulmSjh-v_XDyLEid)**
+
+**[Zoom Recordings From Lab .... coming soon]**
