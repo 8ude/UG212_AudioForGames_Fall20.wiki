@@ -13,3 +13,7 @@
 **[Zoom Recordings From Lecture](https://nyu.zoom.us/rec/share/VyV8W3vCJ567Nc6r-wUjh2M1-dnfS21fip_E_bntV2S72QdFwZtoyMPYGVLeoUrg.ulmSjh-v_XDyLEid)**
 
 **[Zoom Recordings From Lab](https://nyu.zoom.us/rec/share/uU_DmV1I5AVGuEYn4_6oNsGuvx4QG0Yo6uaae9ysrwGGyhVh5rshjS15wgwAifDo.6a9EMAac0RWVQdpU)**
+
+**[Lecture Extra Part 1 - Psychoacoustics explanation](https://youtu.be/D8rVxtGV4_A)**
+
+**[Lecture Extra Part 2 - Sound Design Histories + Techniques](https://youtu.be/-N2SpZhDW5o)**
