@@ -13,3 +13,6 @@
 **[Zoom Recordings From Lecture](https://nyu.zoom.us/rec/share/VyV8W3vCJ567Nc6r-wUjh2M1-dnfS21fip_E_bntV2S72QdFwZtoyMPYGVLeoUrg.ulmSjh-v_XDyLEid)**
 
 **[Zoom Recordings From Lab](https://nyu.zoom.us/rec/share/uU_DmV1I5AVGuEYn4_6oNsGuvx4QG0Yo6uaae9ysrwGGyhVh5rshjS15wgwAifDo.6a9EMAac0RWVQdpU)**
+
+### Week 4:
+**[Intro to Unity Audio and the Block Dog project](https://nyu.zoom.us/rec/share/T2FQ6V3G-AtmWTZBZcYZ85K68rs9xl0ouzecP1cZDBJmgivKB-9xVlxTwlQRwwc.LuR7FSEzhAen3obS)**
