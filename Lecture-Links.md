@@ -16,3 +16,5 @@
 
 ### Week 4:
 **[Intro to Unity Audio and the Block Dog project](https://nyu.zoom.us/rec/share/T2FQ6V3G-AtmWTZBZcYZ85K68rs9xl0ouzecP1cZDBJmgivKB-9xVlxTwlQRwwc.LuR7FSEzhAen3obS)**
+
+**[Making Loops in Reaper](https://nyu.zoom.us/rec/share/C0ziddsTneJ1k2NCtqGKcmlhTZnjZUvgLWL0oYJZ14j_UNK28YmYla-7DBQfyoW1.Q1k4A50OfcxRrrOZ)**
