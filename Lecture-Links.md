@@ -18,3 +18,6 @@
 **[Intro to Unity Audio and the Block Dog project](https://nyu.zoom.us/rec/share/T2FQ6V3G-AtmWTZBZcYZ85K68rs9xl0ouzecP1cZDBJmgivKB-9xVlxTwlQRwwc.LuR7FSEzhAen3obS)**
 
 **[Making Loops in Reaper](https://nyu.zoom.us/rec/share/C0ziddsTneJ1k2NCtqGKcmlhTZnjZUvgLWL0oYJZ14j_UNK28YmYla-7DBQfyoW1.Q1k4A50OfcxRrrOZ)**
+
+### Week 5:
+**[Class Critique and Unity Audio Scripting](https://nyu.zoom.us/rec/share/pcB4CsNJOL9NVj0nP0GBlx0H5VkKy_xrBCwmCg7fryp7nXXsMA3bEktFQryZ9-g.LXs34uS2UxqveDxI?startTime=1601325461000)** 
