@@ -21,3 +21,6 @@
 
 ### Week 5:
 **[Class Critique and Unity Audio Scripting](https://nyu.zoom.us/rec/share/pcB4CsNJOL9NVj0nP0GBlx0H5VkKy_xrBCwmCg7fryp7nXXsMA3bEktFQryZ9-g.LXs34uS2UxqveDxI?startTime=1601325461000)** 
+
+### Week 6:
+**[Lecture Slides - Microphones and Gain Staging](https://docs.google.com/presentation/d/1I9De9cNMK3CrPRHycIpYrDuoR_aHx5amdtB_7dcZobI/edit?usp=sharing)** 
