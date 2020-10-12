@@ -15,3 +15,11 @@
 **[Audio Effects Part 1 - Delay and Reverb](https://www.loom.com/share/4820ce75f9f543f099e5d1a10fdef85c)**
 
 **[Marshall McGee Video - Frequency Shifters + Anime Sounds](https://www.youtube.com/watch?v=8uJnIijUnX8)**
+
+## Middleware Project Breakdowns:
+
+**[Overwatch (Wwise)](https://www.youtube.com/watch?v=fGDOgn2WXLs)**
+
+**[No Straight Roads (Wwise)](https://www.facebook.com/watch/402302643198755/349654956346096/)**
+
+**[Celeste (FMOD)](https://www.twitch.tv/videos/248998904)**
