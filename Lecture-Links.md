@@ -24,3 +24,6 @@
 
 ### Week 6:
 **[Lecture Slides - Microphones and Gain Staging](https://docs.google.com/presentation/d/1I9De9cNMK3CrPRHycIpYrDuoR_aHx5amdtB_7dcZobI/edit?usp=sharing)** 
+
+### Week 7:
+**[Normalization and FMOD Intro](https://nyu.zoom.us/rec/share/xwb12GWSwgmz842yuqfu_Czlmh0Nx4WW2cx_CdCljzVVeNJxe9BThcicfIhz2RwV.XQ--wS0ZddFA2Nd7)** 
