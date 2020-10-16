@@ -27,3 +27,5 @@
 
 ### Week 7:
 **[Normalization and FMOD Intro](https://nyu.zoom.us/rec/share/xwb12GWSwgmz842yuqfu_Czlmh0Nx4WW2cx_CdCljzVVeNJxe9BThcicfIhz2RwV.XQ--wS0ZddFA2Nd7)** 
+
+**[3D Reskin Overview](https://nyu.zoom.us/rec/share/rs6POvQ4FQf7Dq03mqA3lmZTKX-MT96Emtt6ux5vRxlba1QakwftCP6NaCeu6fbR.7lOpEKKADD0DSNf4)**
