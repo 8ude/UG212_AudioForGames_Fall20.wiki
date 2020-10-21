@@ -25,9 +25,9 @@
 ### Week 6:
 **[Lecture Slides - Microphones and Gain Staging](https://docs.google.com/presentation/d/1I9De9cNMK3CrPRHycIpYrDuoR_aHx5amdtB_7dcZobI/edit?usp=sharing)**
 
-**[Lecture Video - Microphones and Gain Staging](https://nyu.zoom.us/rec/share/tqgQ1MK15MNKzeBg4snIAO2Tn0-eE-Zf23izox_8oHUQZUGkUAgJb4l6VeqKqjtE.RJ1RO2AsOwVZap8u?startTime=1601933003000)
+**[Lecture Video - Microphones and Gain Staging](https://nyu.zoom.us/rec/share/tqgQ1MK15MNKzeBg4snIAO2Tn0-eE-Zf23izox_8oHUQZUGkUAgJb4l6VeqKqjtE.RJ1RO2AsOwVZap8u?startTime=1601933003000)**
 
-**[Lab Video - Compressors](https://nyu.zoom.us/rec/share/DRbTDNj1NVJub62V4hGUSHOsACAK-h5E11ev19etdwi_mX1FHq7561js4MNGJ1nw.HN1niJFrAnkiPQO8?startTime=1602102233000) 
+**[Lab Video - Compressors](https://nyu.zoom.us/rec/share/DRbTDNj1NVJub62V4hGUSHOsACAK-h5E11ev19etdwi_mX1FHq7561js4MNGJ1nw.HN1niJFrAnkiPQO8?startTime=1602102233000)** 
 
 ### Week 7:
 **[Normalization and FMOD Intro](https://nyu.zoom.us/rec/share/xwb12GWSwgmz842yuqfu_Czlmh0Nx4WW2cx_CdCljzVVeNJxe9BThcicfIhz2RwV.XQ--wS0ZddFA2Nd7)** 
