@@ -2,6 +2,31 @@ This project has had a few revisions; I'm going to document them here in case pe
 
 ## October 26:
 
+**Hoverbot Explosion** sound issue:
+
+The old hoverbot explosion sound wasn't removed from the project, and we aren't making good use of the parameters that have been set up.
+
+Search your project folder for the **VFX_HoverBot_Explosion** prefab
+
+![image](https://user-images.githubusercontent.com/6278122/97196359-c26c5900-1782-11eb-901d-e5215e971a3b.png)
+
+In the inspector, scroll down to the AudioSource component.  Right click and select "Remove Component"
+
+![image](https://user-images.githubusercontent.com/6278122/97196465-e29c1800-1782-11eb-9810-af9d57b57541.png)
+
+Right now in the fmod project, our enemy destroy sound has a parameter called "EnemyType" with two options: regular and boss.  These correspond to values 0.0 and 1.0, respectively.
+
+Since this explosion is just for a normal enemy, we can set the parameter on this explosion prefab accordingly.  Go to Initial parameter values, click "Add", and find the EnemyType parameter.  Set it's initial value to 0.0 using the slider.
+
+![image](https://user-images.githubusercontent.com/6278122/97196788-41fa2800-1783-11eb-8753-6792b5c5b19e.png)
+
+Then, we can change it to 1.0 on our Turret Boss enemy, which uses the prefab called VFX_Explosion
+
+![image](https://user-images.githubusercontent.com/6278122/97197121-a5845580-1783-11eb-8fe5-aedfd31567fa.png)
+
+***
+
+
 **Player Lose** sound issue:
 
 In the Secondary Scene, on the **ReskinGameAudio** game object
@@ -50,6 +75,9 @@ If you ever need to re-integrate the FMOD Unity plugin, or want to use this for 
 Lastly, on line 146, add a line of code to subscribe to the OnDamaged event on the player's health script:
 
 ![image](https://user-images.githubusercontent.com/6278122/97194528-9fd94080-1780-11eb-960a-b1f7a43de111.png)
+
+
+
 
 
 
