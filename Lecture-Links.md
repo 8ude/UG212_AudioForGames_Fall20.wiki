@@ -36,3 +36,5 @@
 
 ### Week 8:
 **[Creating Ambiences with FMOD and Unity](https://nyu.zoom.us/rec/play/84aLclZlJty37tlDppw90AArP58R13NCWxf8TXhdpc4OvSRkFZI9KldG8NwAx8BkAqy2lUjXFquQYkbg.EP-JUiPiWg3Jqcpy)**
+
+**[Guest Lecture - Maize Wallin](https://nyu.zoom.us/rec/share/TE3CzyR7W6SfqZahMz5ht1KqcZF9NoydHJ-q1wA4jykDhXab5keslUzRblTHA2H7._aCgXQBdLt84IGUZ)**
