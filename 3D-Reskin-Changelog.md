@@ -77,6 +77,27 @@ Lastly, on line 146, add a line of code to subscribe to the OnDamaged event on t
 ![image](https://user-images.githubusercontent.com/6278122/97194528-9fd94080-1780-11eb-960a-b1f7a43de111.png)
 
 
+***
+
+**Low Health sound issue**:
+
+It turns out our low health sound keeps playing even when they player heals themselves.  Fortunately, this is a pretty easy fix.
+
+In FMOD Studio, go to the PickupHealth event, under the PlayerPowerups Folder
+
+Click on the Command Instrument in the second track from the top.  
+
+![image](https://user-images.githubusercontent.com/6278122/97198221-f6e11480-1784-11eb-820f-e20e4678b766.png)
+
+Right now, it's not doing anything.  Change the command type to Stop Event, and change the target to Event > UISounds > LowHealth
+
+![image](https://user-images.githubusercontent.com/6278122/97198127-d9ac4600-1784-11eb-851a-ce85b4d0f1ba.png)
+
+Make sure to save and build for your changes to take effect.
+
+
+
+
 
 
 
