@@ -26,9 +26,15 @@ Add the following script around line 203 of PlayerCharacterController.cs:
 
 Lets look at what this code is doing:
 * we're telling FMOD to "PlayOneShot" which means that FMOD will play a sound, and let it play to the end, then release it from memory.  This isn't a great method to use for ambiences, loops, or other sounds that will stay around for awhile.
-* the first argument of the "PlayOneShot" code is a string, which tells FMOD which sound to play.  I have an script called ReskinGameAudio.cs, and all it does is hold references to FMOD events.  FMOD references events via strings, which can be long and difficult to remember.  I find it useful to encode these into variables, so I can use visual studio's autocomplete and never have to worry about typos in my code.  So, ReskinGameAudio.instance.audioRefs.PlayerTakeDamage is the same as typing "event:/PlayerCombat/PlayerTakeDamage".  The only difference is I don't have to remember any names, which becomes really useful when you have a lot of events.
-* the second argument of the PlayOneShot code is a parameter reference ("PlayerHealth"), and the third is the value that we want to set the parameter to (our players current health, referenced on the m_Health script).  Here, I do need to remember the exact name of my parameter as it appears in FMOD.
-* this argument is actually code that I modified in the FMODUnity.RuntimeManager script.  You can select the "PlayOneShot" method and (in Visual Studio), right click and select "Go To Definition (F12)"
+* the first argument of the "PlayOneShot" code is a string, which tells FMOD which sound to play.  I have an script called ReskinGameAudio.cs, and all it does is hold references to FMOD events.  FMOD references events via strings, which can be long and difficult to remember.  
+
+I find it useful to encode these into variables, so I can use Visual Studio (my IDE) autocomplete and never have to worry about typos in my code.  So, ReskinGameAudio.instance.audioRefs.PlayerTakeDamage is the same as typing "event:/PlayerCombat/PlayerTakeDamage".  The only difference is I don't have to remember any names, which becomes really useful when you have a lot of events.
+
+* the second argument of the PlayOneShot code is a parameter reference ("PlayerHealth"), and the third is the value that we want to set the parameter to (our players current health, referenced on the m_Health script).  
+
+Here, I do need to remember the exact name of my parameter as it appears in FMOD.
+
+* I actually slightly modified the fmod source code in the FMODUnity.RuntimeManager script.  You can select the "PlayOneShot" method and (in Visual Studio), right click and select "Go To Definition (F12)"
 
 ![image](https://user-images.githubusercontent.com/6278122/97189110-9f3dab80-177a-11eb-8d22-9b9c713f9128.png)
 
@@ -38,7 +44,7 @@ You can see that there are a number of methods called PlayOneShot, and PlayOneSh
 
 Here, I've overloaded the methods so that they can take _Parameters_, which we can then use in FMOD to affect changes to sound.
 
-If you ever need to re-integrate the FMOD Unity plugin, or want to use this for a different project, I highly recommend you implement these overloads!  You can use the [RuntimeManager.cs script from this project](https://github.com/8ude/UG212_AudioForGames_Fall20/blob/master/SampleFPS/Assets/Plugins/FMOD/src/Runtime/RuntimeManager.cs) if you're on FMOD v. 2.01.05, or just grab lines 999-1079.
+If you ever need to re-integrate the FMOD Unity plugin, or want to use this for a different project, I highly recommend you implement these overloads!  You can use the [RuntimeManager.cs script from this project](https://github.com/8ude/UG212_AudioForGames_Fall20/blob/master/SampleFPS/Assets/Plugins/FMOD/src/Runtime/RuntimeManager.cs) if you're on FMOD v. 2.01.05, or just grab lines 999-1079.  Parameters are one of the most useful parts of FMOD studio, and most of your audio events are probably going to be "One Shots"
 
 
 
