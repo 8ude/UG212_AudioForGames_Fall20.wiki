@@ -20,11 +20,12 @@ Look at the scriptable object called **FMODReferences**.  Scroll down to _Player
 
 Apparently this was never properly scripted!
 
-Add the following script around line 203 of PlayerCharacterController.cs:
+Add the following script around line 203 of PlayerCharacterController.cs (you don't need the comments):
 
-![image](https://user-images.githubusercontent.com/6278122/97186520-c2b32700-1777-11eb-9db3-9ac7b9fbe06c.png)
+![image](https://user-images.githubusercontent.com/6278122/97193969-f98d3b00-177f-11eb-8d37-190c54309738.png)
 
 Lets look at what this code is doing:
+* when the player is damaged, the health script sends out an onDamaged event, and passes along a few parameters.  we don't use those values for our sound, but we need to account for them.
 * we're telling FMOD to "PlayOneShot" which means that FMOD will play a sound, and let it play to the end, then release it from memory.  This isn't a great method to use for ambiences, loops, or other sounds that will stay around for awhile.
 * the first argument of the "PlayOneShot" code is a string, which tells FMOD which sound to play.  I have an script called ReskinGameAudio.cs, and all it does is hold references to FMOD events.  FMOD references events via strings, which can be long and difficult to remember.  
 
@@ -45,6 +46,10 @@ You can see that there are a number of methods called PlayOneShot, and PlayOneSh
 Here, I've overloaded the methods so that they can take _Parameters_, which we can then use in FMOD to affect changes to sound.
 
 If you ever need to re-integrate the FMOD Unity plugin, or want to use this for a different project, I highly recommend you implement these overloads!  You can use the [RuntimeManager.cs script from this project](https://github.com/8ude/UG212_AudioForGames_Fall20/blob/master/SampleFPS/Assets/Plugins/FMOD/src/Runtime/RuntimeManager.cs) if you're on FMOD v. 2.01.05, or just grab lines 999-1079.  Parameters are one of the most useful parts of FMOD studio, and most of your audio events are probably going to be "One Shots"
+
+Lastly, on line 146, add a line of code to subscribe to the OnDamaged event on the player's health script:
+
+![image](https://user-images.githubusercontent.com/6278122/97194528-9fd94080-1780-11eb-960a-b1f7a43de111.png)
 
 
 
