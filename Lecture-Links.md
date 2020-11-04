@@ -43,3 +43,6 @@
 **[Project Fixes and Basic FMOD Scripting](https://nyu.zoom.us/rec/share/LfLQzqTXzmKC0xbw9j0zZ8PwjVFcaZl3Ay5j13t27HQPDAeKAIacolcf5v0HZerK.Vl7jL17VyBXiEKRv)**
 
 **[Making an Enemy Move Speed Parameter and Connecting It to Unity](https://nyu.zoom.us/rec/share/ygKors8SeFzMEo6sdLZkIgNky7guaDRb1fEHK2-qNitoNVGcgzNfGLiRrt3tSat4.93L0nYNuN1hOAjjv)**
+
+### Week 10:
+**[Resonance Audio and Sound Space Assignment](https://nyu.zoom.us/rec/share/E4bipRhu0xyP9Sgt9MFLtojUApkYgkj5CRdC03cyVZNt_1U8yKhejOl6sZSql0SA.FqBAAXop4zucQzX0)**
