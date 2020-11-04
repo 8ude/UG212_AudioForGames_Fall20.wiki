@@ -16,6 +16,8 @@
 
 **[Marshall McGee Video - Frequency Shifters + Anime Sounds](https://www.youtube.com/watch?v=8uJnIijUnX8)**
 
+**[Creating and Implementing Ambisonics](https://youtu.be/64jXlpDq-8w)**
+
 ## Middleware Project Breakdowns:
 
 **[Overwatch (Wwise)](https://www.youtube.com/watch?v=fGDOgn2WXLs)**
