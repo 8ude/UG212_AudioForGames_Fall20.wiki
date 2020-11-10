@@ -46,3 +46,6 @@
 
 ### Week 10:
 **[Resonance Audio and Sound Space Assignment](https://nyu.zoom.us/rec/share/E4bipRhu0xyP9Sgt9MFLtojUApkYgkj5CRdC03cyVZNt_1U8yKhejOl6sZSql0SA.FqBAAXop4zucQzX0)**
+
+### Week 11:
+**[Discussion about Music (and a bit of FMOD)](https://nyu.zoom.us/rec/share/b1NrPWVeV8abGSgNmT5ybyzckBeXl7vZpa3HY3c7CE1pKR2eiaO-HGZY3X-lOVNj.kqU5iqahlCVzSVIb)**
