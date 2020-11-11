@@ -15,8 +15,11 @@ The tracker-style interface takes some time to learn, but there are a lot of sou
 
 All of these can be used with Reaper:
 
+[TX16Wx](https://www.tx16wx.com/download/)
+TX16Wx is a cross platform sampler (like the reaper SamploMatic, but much much easier to use).  I prefer Grace, but if you're on a Mac I'd recommend TX16Wx.  It's also pretty useful for doing re-scores and foley sound effects, like we did during week 3.
+
 [Grace](http://www.onesmallclue.com/plugin/grace/)
-Grace is a sampler plugin (like the reaper SamploMatic, but much much easier to use).  It's also pretty useful for doing re-scores and foley sound effects, like we did during week 3.
+Grace is a sampler plugin.  Unfortunately it's only for Windows :( 
 
 [Helm](https://tytel.org/helm/)
 Helm is a really nice subtractive synth, with some extra features and effects built in.  It also has a Unity Plugin (not free) that you can use to make generative music
