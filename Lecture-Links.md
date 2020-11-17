@@ -51,3 +51,6 @@
 **[Discussion about Music (and a bit of FMOD)](https://nyu.zoom.us/rec/share/b1NrPWVeV8abGSgNmT5ybyzckBeXl7vZpa3HY3c7CE1pKR2eiaO-HGZY3X-lOVNj.kqU5iqahlCVzSVIb)**
 
 **[Music Making in Reaper](https://youtu.be/7_PEbuLQZvM)**
+
+## Week 12:
+**[Interactive Music, Working With Music in FMOD](https://nyu.zoom.us/rec/share/68Y0wskwkRydTM_Qtl-dDZvbvwzAIu51IFC8THSLEgljAtv3lyOP6oAuSvf5w-7i.bvUsKaVSe-o6g2j0)**
