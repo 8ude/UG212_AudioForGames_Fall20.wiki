@@ -54,3 +54,6 @@
 
 ## Week 12:
 **[Interactive Music, Working With Music in FMOD](https://nyu.zoom.us/rec/share/68Y0wskwkRydTM_Qtl-dDZvbvwzAIu51IFC8THSLEgljAtv3lyOP6oAuSvf5w-7i.bvUsKaVSe-o6g2j0)**
+
+## Week 14:
+**[Voice Over](https://nyu.zoom.us/rec/share/FkH9jQLTItLrh4TzAw7guY9SkHZVGPiSx9L50a3mos-DtyRuaHJEjcXjJ87hT7Av.tkxCAo45eL52DnJs)
