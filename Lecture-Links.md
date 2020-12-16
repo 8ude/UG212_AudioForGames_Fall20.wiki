@@ -57,3 +57,7 @@
 
 ## Week 14:
 **[Voice Over](https://nyu.zoom.us/rec/share/FkH9jQLTItLrh4TzAw7guY9SkHZVGPiSx9L50a3mos-DtyRuaHJEjcXjJ87hT7Av.tkxCAo45eL52DnJs)**
+
+## Final:
+**[Final Critiques - Zoom](https://nyu.zoom.us/rec/share/5CXa-66N6E9QPCTaExfaabtx57G5J2HTDfUS8B0LeAZtojMNhBOKxCHEEVNXkJ2h.vobQERvkaj3lX33s)**
+**[Final Critiques - OBS Desktop Version PENDING]()
