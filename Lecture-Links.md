@@ -60,4 +60,5 @@
 
 ## Final:
 **[Final Critiques - Zoom](https://nyu.zoom.us/rec/share/5CXa-66N6E9QPCTaExfaabtx57G5J2HTDfUS8B0LeAZtojMNhBOKxCHEEVNXkJ2h.vobQERvkaj3lX33s)**
-**[Final Critiques - OBS Desktop Version PENDING]()
+
+**[Final Critiques - OBS Desktop Version PENDING]()**
